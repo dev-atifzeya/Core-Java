@@ -36,6 +36,6 @@ public class Emp implements Comparable {
 
           return this.id - e.id;        // for int values of if
 
-       // return this.name.compareTo(e.name);  // for string value
+       // return this.name.compareTo(e.name);  // for string value we do this
     }
 }
