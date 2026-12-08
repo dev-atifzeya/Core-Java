@@ -32,7 +32,7 @@ public class Emp implements Comparable {
           return 0;
         */
 
-        //  return this.age - e.age;      // for int values of age
+        //  return this.age - e.age;      // for int values of age we do thsi
 
           return this.id - e.id;        // for int values of if
 
