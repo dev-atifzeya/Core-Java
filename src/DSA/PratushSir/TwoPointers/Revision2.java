@@ -72,18 +72,4 @@ public class Revision2 {
         }
         return b;
     }
-
-    public static int[] twoSum(int[] a, int target) {
-        int left = 0, right = a.length - 1;
-        while (left < right) {
-            int sum = a[left] + a[right];
-
-            if (sum == target)
-                return new int[]{left, right};
-            else if (sum < target)
-                left++;
-            else right--;
-        }
-        return new int[]{-1, -1};
-    }
 }
